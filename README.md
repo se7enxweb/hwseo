@@ -42,3 +42,5 @@ Installation
 Drop the code to <code>extension/hwseo</code>. Then, activate the extension for your site/siteaccess. E.g. in <code>settings/override/site.ini.append.php</code>:
 
     ActiveExtensions[]=hwseo
+
+**Official status:** Officially Approved for Exponential 6.
